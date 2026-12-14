@@ -11,7 +11,7 @@
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="24" y="34" fill="#1f2328" font-size="16" font-weight="700">Star History</text>
     <text x="126" y="34" fill="#656d76" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">nkemjp2/last30days-skill</text>
-    <text x="24" y="53" fill="#656d76" font-size="12">Jan 2026 – Dec 13, 2026  ·  +6,480 last 30d</text>
+    <text x="24" y="53" fill="#656d76" font-size="12">Jan 2026 – Dec 14, 2026  ·  +6,360 last 30d</text>
 
     <rect x="732" y="20" width="84" height="28" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1" />
     <path d="M748 27.5l1.85 3.75 4.14.6-3 2.92.71 4.13L748 36.95l-3.7 1.95.71-4.13-3-2.92 4.14-.6z" fill="#eab308" />
@@ -29,49 +29,49 @@
   <text x="52" y="78.0" text-anchor="end" fill="#656d76" font-size="11.5" font-weight="500">80K</text>
   <line x1="77.0" y1="336.0" x2="77.0" y2="341.0" stroke="#d0d7de" stroke-width="1" />
   <text x="77.0" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Feb</text>
-  <line x1="137.2" y1="336.0" x2="137.2" y2="341.0" stroke="#d0d7de" stroke-width="1" />
-  <text x="137.2" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Mar</text>
-  <line x1="203.8" y1="336.0" x2="203.8" y2="341.0" stroke="#d0d7de" stroke-width="1" />
-  <text x="203.8" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Apr</text>
-  <line x1="268.3" y1="336.0" x2="268.3" y2="341.0" stroke="#d0d7de" stroke-width="1" />
-  <text x="268.3" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">May</text>
-  <line x1="334.9" y1="336.0" x2="334.9" y2="341.0" stroke="#d0d7de" stroke-width="1" />
-  <text x="334.9" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Jun</text>
-  <line x1="399.4" y1="336.0" x2="399.4" y2="341.0" stroke="#d0d7de" stroke-width="1" />
-  <text x="399.4" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Jul</text>
-  <line x1="466.0" y1="336.0" x2="466.0" y2="341.0" stroke="#d0d7de" stroke-width="1" />
-  <text x="466.0" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Aug</text>
-  <line x1="532.6" y1="336.0" x2="532.6" y2="341.0" stroke="#d0d7de" stroke-width="1" />
-  <text x="532.6" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Sep</text>
-  <line x1="597.1" y1="336.0" x2="597.1" y2="341.0" stroke="#d0d7de" stroke-width="1" />
-  <text x="597.1" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Oct</text>
-  <line x1="663.7" y1="336.0" x2="663.7" y2="341.0" stroke="#d0d7de" stroke-width="1" />
-  <text x="663.7" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Nov</text>
-  <line x1="728.2" y1="336.0" x2="728.2" y2="341.0" stroke="#d0d7de" stroke-width="1" />
-  <text x="728.2" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Dec</text>
+  <line x1="137.0" y1="336.0" x2="137.0" y2="341.0" stroke="#d0d7de" stroke-width="1" />
+  <text x="137.0" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Mar</text>
+  <line x1="203.4" y1="336.0" x2="203.4" y2="341.0" stroke="#d0d7de" stroke-width="1" />
+  <text x="203.4" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Apr</text>
+  <line x1="267.7" y1="336.0" x2="267.7" y2="341.0" stroke="#d0d7de" stroke-width="1" />
+  <text x="267.7" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">May</text>
+  <line x1="334.1" y1="336.0" x2="334.1" y2="341.0" stroke="#d0d7de" stroke-width="1" />
+  <text x="334.1" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Jun</text>
+  <line x1="398.4" y1="336.0" x2="398.4" y2="341.0" stroke="#d0d7de" stroke-width="1" />
+  <text x="398.4" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Jul</text>
+  <line x1="464.8" y1="336.0" x2="464.8" y2="341.0" stroke="#d0d7de" stroke-width="1" />
+  <text x="464.8" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Aug</text>
+  <line x1="531.2" y1="336.0" x2="531.2" y2="341.0" stroke="#d0d7de" stroke-width="1" />
+  <text x="531.2" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Sep</text>
+  <line x1="595.5" y1="336.0" x2="595.5" y2="341.0" stroke="#d0d7de" stroke-width="1" />
+  <text x="595.5" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Oct</text>
+  <line x1="661.9" y1="336.0" x2="661.9" y2="341.0" stroke="#d0d7de" stroke-width="1" />
+  <text x="661.9" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Nov</text>
+  <line x1="726.1" y1="336.0" x2="726.1" y2="341.0" stroke="#d0d7de" stroke-width="1" />
+  <text x="726.1" y="356.0" text-anchor="middle" fill="#656d76" font-size="11.5" font-weight="500">Dec</text>
 
-    <path d="M62.0,336.0 L64.1,335.0 L66.3,332.7 L70.6,331.1 L85.6,329.4 L107.1,327.8 L132.9,326.2 L167.3,322.9 L184.5,321.3 L186.6,319.6 L188.8,316.4 L190.9,306.5 L193.1,300.0 L195.2,293.4 L199.5,286.9 L206.0,280.3 L218.9,273.8 L231.8,267.2 L251.1,260.7 L294.1,254.1 L324.2,250.8 L343.5,247.6 L347.8,237.8 L350.0,231.2 L352.1,218.1 L354.3,211.6 L360.7,205.0 L369.3,195.8 L408.0,178.2 L446.7,164.1 L483.2,149.1 L521.9,143.3 L560.6,134.4 L584.2,130.3 L586.4,129.8 L588.5,129.6 L590.7,129.3 L592.8,129.0 L595.0,128.7 L597.1,128.5 L599.3,128.4 L601.4,128.2 L603.6,128.0 L605.7,127.7 L607.9,127.6 L610.0,127.4 L612.2,127.1 L614.3,126.9 L616.5,126.7 L618.6,126.4 L620.8,126.1 L622.9,125.8 L625.1,125.5 L627.2,125.0 L629.4,124.7 L631.5,124.4 L633.7,124.2 L635.8,123.8 L638.0,123.5 L640.1,123.1 L642.2,122.7 L644.4,122.4 L646.5,122.1 L648.7,121.6 L650.8,121.2 L653.0,120.8 L655.1,120.5 L657.3,120.2 L659.4,119.8 L661.6,119.4 L663.7,119.0 L665.9,118.6 L668.0,118.2 L670.2,117.8 L672.3,117.4 L674.5,117.0 L676.6,116.7 L678.8,116.5 L680.9,116.1 L683.1,115.8 L685.2,115.4 L687.4,115.1 L689.5,114.7 L691.7,114.3 L693.8,114.0 L696.0,113.0 L698.1,110.0 L700.3,106.9 L702.4,104.2 L704.6,102.1 L706.7,100.3 L708.9,97.9 L711.0,95.5 L713.2,93.5 L736.8,93.5 L739.0,93.5 L741.1,93.5 L743.3,93.5 L745.4,93.5 L747.6,93.5 L749.7,93.5 L751.9,93.5 L754.0,93.5 L754.0,336.0 L62.0,336.0 Z" fill="url(#starArea_light)" />
-    <path d="M62.0,336.0 L64.1,335.0 L66.3,332.7 L70.6,331.1 L85.6,329.4 L107.1,327.8 L132.9,326.2 L167.3,322.9 L184.5,321.3 L186.6,319.6 L188.8,316.4 L190.9,306.5 L193.1,300.0 L195.2,293.4 L199.5,286.9 L206.0,280.3 L218.9,273.8 L231.8,267.2 L251.1,260.7 L294.1,254.1 L324.2,250.8 L343.5,247.6 L347.8,237.8 L350.0,231.2 L352.1,218.1 L354.3,211.6 L360.7,205.0 L369.3,195.8 L408.0,178.2 L446.7,164.1 L483.2,149.1 L521.9,143.3 L560.6,134.4 L584.2,130.3 L586.4,129.8 L588.5,129.6 L590.7,129.3 L592.8,129.0 L595.0,128.7 L597.1,128.5 L599.3,128.4 L601.4,128.2 L603.6,128.0 L605.7,127.7 L607.9,127.6 L610.0,127.4 L612.2,127.1 L614.3,126.9 L616.5,126.7 L618.6,126.4 L620.8,126.1 L622.9,125.8 L625.1,125.5 L627.2,125.0 L629.4,124.7 L631.5,124.4 L633.7,124.2 L635.8,123.8 L638.0,123.5 L640.1,123.1 L642.2,122.7 L644.4,122.4 L646.5,122.1 L648.7,121.6 L650.8,121.2 L653.0,120.8 L655.1,120.5 L657.3,120.2 L659.4,119.8 L661.6,119.4 L663.7,119.0 L665.9,118.6 L668.0,118.2 L670.2,117.8 L672.3,117.4 L674.5,117.0 L676.6,116.7 L678.8,116.5 L680.9,116.1 L683.1,115.8 L685.2,115.4 L687.4,115.1 L689.5,114.7 L691.7,114.3 L693.8,114.0 L696.0,113.0 L698.1,110.0 L700.3,106.9 L702.4,104.2 L704.6,102.1 L706.7,100.3 L708.9,97.9 L711.0,95.5 L713.2,93.5 L736.8,93.5 L739.0,93.5 L741.1,93.5 L743.3,93.5 L745.4,93.5 L747.6,93.5 L749.7,93.5 L751.9,93.5 L754.0,93.5" fill="none" stroke="#2563eb" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M62.0,336.0 L64.1,335.0 L66.3,332.7 L70.6,331.1 L85.6,329.4 L107.0,327.8 L132.7,326.2 L167.0,322.9 L184.1,321.3 L186.3,319.6 L188.4,316.4 L190.5,306.5 L192.7,300.0 L194.8,293.4 L199.1,286.9 L205.5,280.3 L218.4,273.8 L231.3,267.2 L250.5,260.7 L293.4,254.1 L323.4,250.8 L342.7,247.6 L346.9,237.8 L349.1,231.2 L351.2,218.1 L353.4,211.6 L359.8,205.0 L368.4,195.8 L406.9,178.2 L445.5,164.1 L481.9,149.1 L520.5,143.3 L559.0,134.4 L582.6,130.3 L584.7,129.8 L586.9,129.6 L589.0,129.3 L591.2,129.0 L593.3,128.7 L595.5,128.5 L597.6,128.4 L599.7,128.2 L601.9,128.0 L604.0,127.7 L606.2,127.6 L608.3,127.4 L610.5,127.1 L612.6,126.9 L614.7,126.7 L616.9,126.4 L619.0,126.1 L621.2,125.8 L623.3,125.5 L625.5,125.0 L627.6,124.7 L629.7,124.4 L631.9,124.2 L634.0,123.8 L636.2,123.5 L638.3,123.1 L640.5,122.7 L642.6,122.4 L644.7,122.1 L646.9,121.6 L649.0,121.2 L651.2,120.8 L653.3,120.5 L655.4,120.2 L657.6,119.8 L659.7,119.4 L661.9,119.0 L664.0,118.6 L666.2,118.2 L668.3,117.8 L670.4,117.4 L672.6,117.0 L674.7,116.7 L676.9,116.5 L679.0,116.1 L681.2,115.8 L683.3,115.4 L685.4,115.1 L687.6,114.7 L689.7,114.3 L691.9,114.0 L694.0,113.0 L696.2,110.0 L698.3,106.9 L700.4,104.2 L702.6,102.1 L704.7,100.3 L706.9,97.9 L709.0,95.5 L711.2,93.5 L734.7,93.5 L736.9,93.5 L739.0,93.5 L741.1,93.5 L743.3,93.5 L745.4,93.5 L747.6,93.5 L749.7,93.5 L751.9,93.5 L754.0,93.5 L754.0,336.0 L62.0,336.0 Z" fill="url(#starArea_light)" />
+    <path d="M62.0,336.0 L64.1,335.0 L66.3,332.7 L70.6,331.1 L85.6,329.4 L107.0,327.8 L132.7,326.2 L167.0,322.9 L184.1,321.3 L186.3,319.6 L188.4,316.4 L190.5,306.5 L192.7,300.0 L194.8,293.4 L199.1,286.9 L205.5,280.3 L218.4,273.8 L231.3,267.2 L250.5,260.7 L293.4,254.1 L323.4,250.8 L342.7,247.6 L346.9,237.8 L349.1,231.2 L351.2,218.1 L353.4,211.6 L359.8,205.0 L368.4,195.8 L406.9,178.2 L445.5,164.1 L481.9,149.1 L520.5,143.3 L559.0,134.4 L582.6,130.3 L584.7,129.8 L586.9,129.6 L589.0,129.3 L591.2,129.0 L593.3,128.7 L595.5,128.5 L597.6,128.4 L599.7,128.2 L601.9,128.0 L604.0,127.7 L606.2,127.6 L608.3,127.4 L610.5,127.1 L612.6,126.9 L614.7,126.7 L616.9,126.4 L619.0,126.1 L621.2,125.8 L623.3,125.5 L625.5,125.0 L627.6,124.7 L629.7,124.4 L631.9,124.2 L634.0,123.8 L636.2,123.5 L638.3,123.1 L640.5,122.7 L642.6,122.4 L644.7,122.1 L646.9,121.6 L649.0,121.2 L651.2,120.8 L653.3,120.5 L655.4,120.2 L657.6,119.8 L659.7,119.4 L661.9,119.0 L664.0,118.6 L666.2,118.2 L668.3,117.8 L670.4,117.4 L672.6,117.0 L674.7,116.7 L676.9,116.5 L679.0,116.1 L681.2,115.8 L683.3,115.4 L685.4,115.1 L687.6,114.7 L689.7,114.3 L691.9,114.0 L694.0,113.0 L696.2,110.0 L698.3,106.9 L700.4,104.2 L702.6,102.1 L704.7,100.3 L706.9,97.9 L709.0,95.5 L711.2,93.5 L734.7,93.5 L736.9,93.5 L739.0,93.5 L741.1,93.5 L743.3,93.5 L745.4,93.5 L747.6,93.5 L749.7,93.5 L751.9,93.5 L754.0,93.5" fill="none" stroke="#2563eb" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round" />
 
-  <line x1="193.1" y1="300.0" x2="179.1" y2="268.0" stroke="#656d76" stroke-width="1" stroke-dasharray="2 2" opacity="0.65" />
-  <circle cx="193.1" cy="300.0" r="3.8" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-  <text x="179.1" y="262.0" text-anchor="end" fill="#1f2328" font-size="11.5" font-weight="600">#1 Trending</text>
-  <text x="179.1" y="275.0" text-anchor="end" fill="#656d76" font-size="10.5">Mar 25-27</text>
-  <line x1="352.1" y1="218.1" x2="304.1" y2="196.1" stroke="#656d76" stroke-width="1" stroke-dasharray="2 2" opacity="0.65" />
-  <circle cx="352.1" cy="218.1" r="3.8" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-  <text x="304.1" y="190.1" text-anchor="end" fill="#1f2328" font-size="11.5" font-weight="600">4d #1 Trending</text>
-  <text x="304.1" y="203.1" text-anchor="end" fill="#656d76" font-size="10.5">Jun 6-9</text>
-  <line x1="693.8" y1="114.0" x2="657.8" y2="149.0" stroke="#656d76" stroke-width="1" stroke-dasharray="2 2" opacity="0.65" />
-  <circle cx="693.8" cy="114.0" r="3.8" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
-  <text x="657.8" y="160.0" text-anchor="end" fill="#1f2328" font-size="11.5" font-weight="600">v4 Launch</text>
-  <text x="657.8" y="173.0" text-anchor="end" fill="#656d76" font-size="10.5">Nov 15</text>
+  <line x1="192.7" y1="300.0" x2="178.7" y2="268.0" stroke="#656d76" stroke-width="1" stroke-dasharray="2 2" opacity="0.65" />
+  <circle cx="192.7" cy="300.0" r="3.8" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+  <text x="178.7" y="262.0" text-anchor="end" fill="#1f2328" font-size="11.5" font-weight="600">#1 Trending</text>
+  <text x="178.7" y="275.0" text-anchor="end" fill="#656d76" font-size="10.5">Mar 25-27</text>
+  <line x1="351.2" y1="218.1" x2="303.2" y2="196.1" stroke="#656d76" stroke-width="1" stroke-dasharray="2 2" opacity="0.65" />
+  <circle cx="351.2" cy="218.1" r="3.8" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+  <text x="303.2" y="190.1" text-anchor="end" fill="#1f2328" font-size="11.5" font-weight="600">4d #1 Trending</text>
+  <text x="303.2" y="203.1" text-anchor="end" fill="#656d76" font-size="10.5">Jun 6-9</text>
+  <line x1="691.9" y1="114.0" x2="655.9" y2="149.0" stroke="#656d76" stroke-width="1" stroke-dasharray="2 2" opacity="0.65" />
+  <circle cx="691.9" cy="114.0" r="3.8" fill="#ffffff" stroke="#2563eb" stroke-width="2" />
+  <text x="655.9" y="160.0" text-anchor="end" fill="#1f2328" font-size="11.5" font-weight="600">v4 Launch</text>
+  <text x="655.9" y="173.0" text-anchor="end" fill="#656d76" font-size="10.5">Nov 15</text>
 
     <circle cx="754.0" cy="93.5" r="9" fill="#2563eb" opacity="0.22" />
     <circle cx="754.0" cy="93.5" r="4.8" fill="#2563eb" stroke="#ffffff" stroke-width="2.2" />
     <text x="765.0" y="97.5" fill="#2563eb" font-size="13" font-weight="700">74K</text>
-    <text x="765.0" y="111.5" fill="#656d76" font-size="10.5">Dec 13</text>
+    <text x="765.0" y="111.5" fill="#656d76" font-size="10.5">Dec 14</text>
 
     <text x="24" y="376" fill="#656d76" font-size="10.5">GitHub Stars</text>
-    <text x="816" y="376" text-anchor="end" fill="#656d76" font-size="10.5">Updated Dec 13, 2026 · Auto-updated daily</text>
+    <text x="816" y="376" text-anchor="end" fill="#656d76" font-size="10.5">Updated Dec 14, 2026 · Auto-updated daily</text>
   </g>
 </svg>
